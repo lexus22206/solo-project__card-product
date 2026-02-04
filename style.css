@@ -49,6 +49,10 @@ body {
     color: #4e4e4e;
 }
 
+.content__title span {
+    color: #a70d0d;
+}
+
 .content__price {
     font-size: 30px;
     font-weight: 500;
