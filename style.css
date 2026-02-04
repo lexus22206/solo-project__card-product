@@ -45,6 +45,10 @@ body {
     height: 90px;
 }
 
+.content__title {
+    color: #4e4e4e;
+}
+
 .content__price {
     font-size: 30px;
     font-weight: 500;
